@@ -1,0 +1,34 @@
+{
+    "name": "PlayerControls",
+    "maps": [
+        {
+            "name": "Jogo",
+            "id": "34728590-9216-4549-8d4d-afa66a82e53b",
+            "actions": [
+                {
+                    "name": "Pular",
+                    "type": "Button",
+                    "id": "cd7942a1-bcad-4189-a9fe-875ef57b4207",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "46bb9163-be33-4cbb-845d-ad0f5d65f58a",
+                    "path": "<Keyboard>/space",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Pular",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
